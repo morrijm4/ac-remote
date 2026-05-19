@@ -7,43 +7,84 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;left:-9999px;overflow:hidden">
+    <symbol id="i-power" viewBox="0 0 24 24">
+      <path d="M12 3v8" />
+      <path d="M7 5.8a8 8 0 1 0 10 0" />
+    </symbol>
+    <symbol id="i-temp-up" viewBox="0 0 24 24">
+      <path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z" />
+      <path d="M18 6v4M16 8h4" />
+    </symbol>
+    <symbol id="i-temp-down" viewBox="0 0 24 24">
+      <path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z" />
+      <path d="M16 8h4" />
+    </symbol>
+    <symbol id="i-fan" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="1.5" />
+      <path d="M12 10.6c0-2.6.9-5.1 2.8-6.3 1.5-.9 3.2.5 2.9 2.2-.4 2.4-2.1 4.4-4.3 5.5" />
+      <path d="M13.4 12c2.6 0 5.1.9 6.3 2.8.9 1.5-.5 3.2-2.2 2.9-2.4-.4-4.4-2.1-5.5-4.3" />
+      <path d="M12 13.4c0 2.6-.9 5.1-2.8 6.3-1.5.9-3.2-.5-2.9-2.2.4-2.4 2.1-4.4 4.3-5.5" />
+      <path d="M10.6 12c-2.6 0-5.1-.9-6.3-2.8-.9-1.5.5-3.2 2.2-2.9 2.4.4 4.4 2.1 5.5 4.3" />
+    </symbol>
+    <symbol id="i-cool" viewBox="0 0 24 24">
+      <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9" />
+    </symbol>
+    <symbol id="i-energy" viewBox="0 0 24 24">
+      <path d="M13 2 5 13h6l-1 9 9-12h-6z" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5Z" />
+    </symbol>
+    <symbol id="i-auto" viewBox="0 0 24 24">
+      <path d="M20 7h-6V3" />
+      <path d="M4 17h6v4" />
+      <path d="M4.8 9A8 8 0 0 1 18 7" />
+      <path d="M19.2 15A8 8 0 0 1 6 17" />
+    </symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24">
+      <circle cx="12" cy="13" r="8" />
+      <path d="M12 13V9M12 2h4M10 2h4" />
+    </symbol>
+  </svg>
+
   <main class="remote" aria-label="AC Remote Control">
     <h1>AC Remote</h1>
 
     <div class="controls">
-      <button class="btn power" data-command="power_toggle" type="button">Power</button>
+      <button class="btn power" data-command="power_toggle" type="button"><svg class="icon" aria-hidden="true"><use href="#i-power"></use></svg>Power</button>
 
       <section aria-label="Temperature">
         <p class="label">Temperature</p>
         <div class="row">
-          <button class="btn" data-command="temp_up" type="button">Temp +</button>
-          <button class="btn" data-command="temp_down" type="button">Temp -</button>
+          <button class="btn" data-command="temp_up" type="button"><svg class="icon" aria-hidden="true"><use href="#i-temp-up"></use></svg>Temp +</button>
+          <button class="btn" data-command="temp_down" type="button"><svg class="icon" aria-hidden="true"><use href="#i-temp-down"></use></svg>Temp -</button>
         </div>
       </section>
 
       <section aria-label="Fan Speed">
         <p class="label">Fan Speed</p>
         <div class="row">
-          <button class="btn" data-command="fan_up" type="button">Fan +</button>
-          <button class="btn" data-command="fan_down" type="button">Fan -</button>
+          <button class="btn" data-command="fan_up" type="button"><svg class="icon" aria-hidden="true"><use href="#i-fan"></use></svg>Fan +</button>
+          <button class="btn" data-command="fan_down" type="button"><svg class="icon" aria-hidden="true"><use href="#i-fan"></use></svg>Fan -</button>
         </div>
       </section>
 
       <section aria-label="Modes">
         <p class="label">Modes</p>
         <div class="row three-col">
-          <button class="btn mode" data-command="mode_cool" type="button">Cool</button>
-          <button class="btn mode" data-command="mode_energy_saver" type="button">Energy Saver</button>
-          <button class="btn mode" data-command="mode_fan_only" type="button">Fan Only</button>
+          <button class="btn mode" data-command="mode_cool" type="button"><svg class="icon" aria-hidden="true"><use href="#i-cool"></use></svg>Cool</button>
+          <button class="btn mode" data-command="mode_energy_saver" type="button"><svg class="icon" aria-hidden="true"><use href="#i-energy"></use></svg>Energy Saver</button>
+          <button class="btn mode" data-command="mode_fan_only" type="button"><svg class="icon" aria-hidden="true"><use href="#i-fan"></use></svg>Fan Only</button>
         </div>
       </section>
 
       <section aria-label="Extra Controls">
         <p class="label">Extra</p>
         <div class="row three-col">
-          <button class="btn alt" data-command="sleep_toggle" type="button">Sleep</button>
-          <button class="btn alt" data-command="auto_fan_toggle" type="button">Auto Fan</button>
-          <button class="btn alt" data-command="timer_toggle" type="button">Timer</button>
+          <button class="btn alt" data-command="sleep_toggle" type="button"><svg class="icon" aria-hidden="true"><use href="#i-moon"></use></svg>Sleep</button>
+          <button class="btn alt" data-command="auto_fan_toggle" type="button"><svg class="icon" aria-hidden="true"><use href="#i-auto"></use></svg>Auto Fan</button>
+          <button class="btn alt" data-command="timer_toggle" type="button"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg>Timer</button>
         </div>
       </section>
     </div>
