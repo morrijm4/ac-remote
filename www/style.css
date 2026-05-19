@@ -1,0 +1,124 @@
+:root {
+  --bg: radial-gradient(circle at top, #13263c 0%, #08111b 60%, #05090f 100%);
+  --panel: #0e1a28;
+  --panel-border: #2d4560;
+  --text: #eef5ff;
+  --muted: #9fb4cf;
+  --action: #2b7fff;
+  --action-press: #1f67d4;
+  --mode: #2e9e72;
+  --mode-press: #257c5a;
+  --alt: #a16fde;
+  --alt-press: #8357bb;
+  --power: #ff5d4d;
+  --power-press: #db4132;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.remote {
+  width: min(94vw, 420px);
+  background: linear-gradient(180deg, #122234 0%, var(--panel) 100%);
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+  padding: 1.25rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+}
+
+.controls {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.label {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.row.three-col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.btn {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.95rem 0.75rem;
+  background: var(--action);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 100ms ease, background-color 100ms ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+  background: var(--action-press);
+}
+
+.btn.power {
+  background: var(--power);
+}
+
+.btn.power:active {
+  background: var(--power-press);
+}
+
+.btn.mode {
+  background: var(--mode);
+}
+
+.btn.mode:active {
+  background: var(--mode-press);
+}
+
+.btn.alt {
+  background: var(--alt);
+}
+
+.btn.alt:active {
+  background: var(--alt-press);
+}
+
+#status {
+  margin: 1rem 0 0;
+  min-height: 1.4rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (max-width: 420px) {
+  .row.three-col {
+    grid-template-columns: 1fr;
+  }
+}

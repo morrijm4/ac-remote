@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AC Remote</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="remote" aria-label="AC Remote Control">
+    <h1>AC Remote</h1>
+
+    <div class="controls">
+      <button class="btn power" data-command="power_toggle" type="button">Power</button>
+
+      <section aria-label="Temperature">
+        <p class="label">Temperature</p>
+        <div class="row">
+          <button class="btn" data-command="temp_up" type="button">Temp +</button>
+          <button class="btn" data-command="temp_down" type="button">Temp -</button>
+        </div>
+      </section>
+
+      <section aria-label="Fan Speed">
+        <p class="label">Fan Speed</p>
+        <div class="row">
+          <button class="btn" data-command="fan_up" type="button">Fan +</button>
+          <button class="btn" data-command="fan_down" type="button">Fan -</button>
+        </div>
+      </section>
+
+      <section aria-label="Modes">
+        <p class="label">Modes</p>
+        <div class="row three-col">
+          <button class="btn mode" data-command="mode_cool" type="button">Cool</button>
+          <button class="btn mode" data-command="mode_energy_saver" type="button">Energy Saver</button>
+          <button class="btn mode" data-command="mode_fan_only" type="button">Fan Only</button>
+        </div>
+      </section>
+
+      <section aria-label="Extra Controls">
+        <p class="label">Extra</p>
+        <div class="row three-col">
+          <button class="btn alt" data-command="sleep_toggle" type="button">Sleep</button>
+          <button class="btn alt" data-command="auto_fan_toggle" type="button">Auto Fan</button>
+          <button class="btn alt" data-command="timer_toggle" type="button">Timer</button>
+        </div>
+      </section>
+    </div>
+
+    <p id="status" role="status" aria-live="polite">Ready</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
