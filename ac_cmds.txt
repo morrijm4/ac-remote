@@ -1,0 +1,14 @@
+label,command
+address,f508
+on-off,ee11
+temp-timer-up,f10e
+temp-timer-down,f20d
+fan-faster,fe01
+fan-slower,fb04
+fan-auto,f00f
+mode-cool,f609
+mode-energy-saver,fd02
+mode-fan-only,f807
+sleep,ff00
+timer,f906
+
